@@ -1,7 +1,7 @@
 Welcome to the cacophony_app wiki!
 
 Link
-* MVP list
+* [MVP list](https://github.com/Twiconoclast/cacophony_app/wiki/MVP-list)
 * Schema
 * Sample State
 * Frontend routes and components
