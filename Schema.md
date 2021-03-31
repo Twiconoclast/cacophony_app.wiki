@@ -55,9 +55,9 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, indexed, unique      |
-| server_id   | integer   | not null, indexed, foreign key |
-| member_id   | integer   | not null, indexed, foreign key |
+| `id`          | integer   | not null, indexed, unique      |
+| `server_id`   | integer   | not null, indexed, foreign key |
+| `member_id`   | integer   | not null, indexed, foreign key |
 
 * `server_id` references `servers`
 * `member_id` references `users`
