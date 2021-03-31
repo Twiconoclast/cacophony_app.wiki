@@ -3,7 +3,7 @@ Welcome to the cacophony_app wiki!
 Link
 * [MVP list](https://github.com/Twiconoclast/cacophony_app/wiki/MVP-list)
 * [Schema](https://github.com/Twiconoclast/cacophony_app/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/Twiconoclast/cacophony_app/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes
 
