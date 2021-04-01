@@ -1,0 +1,38 @@
+* `/`
+    * `Splash`
+* `/login`
+    * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/channels/:userId`
+    * `UserServersIndex`
+    * `DirectMessageServerIndex`
+        * `InviteForm`
+    * `FellowServerMemberIndex`
+    * `NewServerForm`
+    * 'UserEditForm'
+* `/channels/:userId/:serverId`
+    * `UserServersIndex`
+        * `NewServerForm`
+    * `SelectedServerChannels`
+        * `InviteForm`
+        * `EditServerForm`
+    * `SelectedChannelDetail`
+        * `SelectedChannelMessages`
+        * `SelectedChannelMessageForm`
+        * `ChannelEditForm`
+    * `SelectedServerMembers`
+        * `RemoveUserForm`
+* `/channels/:userId/:channelId/:serverId`
+    * `UserServersIndex`
+        * `NewServerForm`
+    * `SelectedServerChannels`
+        * `NewChannelForm`
+        * `EditServerForm`
+    * `SelectedChannelDetail`
+        * `SelectedChannelMessages`
+        * `SelectedChannelMessageForm`
+        * `ChannelEditForm`
+    * `SelectedServerMembers`
+        * `InviteForm`
+        * `RemoveUserForm`
