@@ -11,19 +11,7 @@
     * `FellowServerMemberIndex`
     * `NewServerForm`
     * `UserEditForm`
-* `/channels/:userId/:serverId`
-    * `UserServersIndex`
-        * `NewServerForm`
-    * `SelectedServerChannels`
-        * `InviteForm`
-        * `EditServerForm`
-    * `SelectedChannelDetail`
-        * `SelectedChannelMessages`
-        * `SelectedChannelMessageForm`
-        * `ChannelEditForm`
-    * `SelectedServerMembers`
-        * `RemoveUserForm`
-* `/channels/:userId/:serverId/:channelId`
+* `/channels/:serverId/:channelId`
     * `UserServersIndex`
         * `NewServerForm`
     * `SelectedServerChannels`
