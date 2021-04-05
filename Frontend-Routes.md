@@ -10,7 +10,7 @@
         * `InviteForm`
     * `FellowServerMemberIndex`
     * `NewServerForm`
-    * 'UserEditForm'
+    * `UserEditForm`
 * `/channels/:userId/:serverId`
     * `UserServersIndex`
         * `NewServerForm`
@@ -23,7 +23,7 @@
         * `ChannelEditForm`
     * `SelectedServerMembers`
         * `RemoveUserForm`
-* `/channels/:userId/:channelId/:serverId`
+* `/channels/:userId/:serverId/:channelId`
     * `UserServersIndex`
         * `NewServerForm`
     * `SelectedServerChannels`
