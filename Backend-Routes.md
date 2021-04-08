@@ -13,6 +13,9 @@
 * `POST /api/servers` - creates a new server
 * `GET /api/servers/:serverId` - returns server name, owner, channels, and memberships
 * `DELETE /api/servers/:serverId` - deletes the server
+### `server_memberships`
+* `POST /api/server_memberships` - adds a user to a server
+* `POST /api/server_memberships` - removes a user from server
 ### `channels`
 * `GET /api/channels` - returns the channels that belong to the server
 * `POST /api/channels` - creates a new channel
