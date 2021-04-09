@@ -2,7 +2,7 @@
 * `GET /` `StaticPagesController#root`
 # API Endpoints
 ### `users`
-* `GET /api/users` - allows for searching for a user
+* `GET /api/search` - allows for searching for a user
 * `GET /api/users/:userId` - returns the user's username and servers of which he/she is a member
 * `POST /api/users` - creates a new user
 ### `session`
