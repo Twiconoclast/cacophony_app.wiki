@@ -20,6 +20,8 @@
 | `server_name` | string    | not null, indexed, unique      |
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `private`     | boolean   | not null                       |
+| `default_channel_id`     | integer   |    foreign key                |
+| `recipient_id`     | integer   |         foreign key              |
 
 * `owner_id` references `users`
 * index on `[:server_name, :owner_id], unique: true`
