@@ -2,25 +2,25 @@
     * `SplashContainer`
 * `/login`
     * `CreateSessionContainer`
-      * SessionForm
+      * `SessionForm`
 * `/signup`
     * `CreateUserFormContainer`
-      * SessionForm
+      * `SessionForm`
 * `/channels/@me`
-    * UserHomeContainer
-      * PublicServerIndexContainer
-        * PublicServerForm
-      * PrivateServerUserSearchContainer
-      * PrivateServerIndexContainer
+    * `UserHomeContainer`
+      * `PublicServerIndexContainer`
+        * `PublicServerForm`
+      * `PrivateServerUserSearchContainer`
+      * `PrivateServerIndexContainer`
 * `/channels/:serverId/:channelId`
-    * ChannelViewContainer
-      * PublicServerIndexContainer
-        * PublicServerForm
-    * UserSearchFormContainer
-    * PrivateServerUserSearchContainer
-    * PrivateServerIndexContainer
-    * ChannelIndexContainer
-    * MessagesIndexContainer
-      * MessageShow
-        * EditMessageFormContainer
-      * CreateMessageFormContainer
+    * `ChannelViewContainer`
+      * `PublicServerIndexContainer`
+        * `PublicServerForm`
+    * `UserSearchFormContainer`
+    * `PrivateServerUserSearchContainer`
+    * `PrivateServerIndexContainer`
+    * `ChannelIndexContainer`
+    * `MessagesIndexContainer`
+      * `MessageShow`
+        * `EditMessageFormContainer`
+      * `CreateMessageFormContainer`
